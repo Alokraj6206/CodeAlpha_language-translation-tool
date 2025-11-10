@@ -1,0 +1,11 @@
+flask
+flask-cors
+flask-socketio
+python-socketio
+requests
+tqdm
+httpx
+lxml
+python-dotenv
+aiofiles
+tiktoken>=0.5.0
